@@ -1,0 +1,6 @@
+{
+  "name": "AUTO HISTORY UZ",
+  "description": "A digital vehicle history, repair verification, and automotive trust platform for Uzbekistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
