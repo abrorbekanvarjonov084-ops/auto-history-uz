@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 import { localizeJsx } from './localizeJsx';
 
 export default defineConfig(() => {
+  base: '/auto-history-uz/',
   return {
     plugins: [
       localizeJsx(),
